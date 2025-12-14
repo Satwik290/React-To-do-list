@@ -1,0 +1,39 @@
+.taskItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 14px;
+  border-radius: 8px;
+  background: #ffffff;
+  border: 1px solid #ddd;
+  transition: 0.2s ease;
+}
+
+.taskItem:hover {
+  background: #f7f7f7;
+}
+
+.text {
+  flex: 1;
+  margin-left: 10px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #333;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: #999;
+}
+
+.deleteBtn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+  transition: 0.2s;
+}
+
+.deleteBtn:hover {
+  transform: scale(1.2);
+}
